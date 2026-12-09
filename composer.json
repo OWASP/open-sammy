@@ -27,7 +27,7 @@
     "league/commonmark": "^2.4",
     "opis/json-schema": "^2.6",
     "phpdocumentor/reflection-docblock": "5.*",
-    "phpmailer/phpmailer": "6.*",
+    "phpmailer/phpmailer": "7.*",
     "phpoffice/phpspreadsheet": "*",
     "predis/predis": "3.*",
     "scheb/2fa-backup-code": "7.*",
